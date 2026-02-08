@@ -1,5 +1,8 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, signal, OnInit, Inject, PLATFORM_ID } from '@angular/core';
+import { RouterOutlet, Router, NavigationEnd } from '@angular/router';
+import { initFlowbite } from 'flowbite';
+import { isPlatformBrowser } from '@angular/common';
+import { filter } from 'rxjs/operators';
 
 @Component({
   selector: 'app-root',
@@ -7,6 +10,21 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
+export class App implements OnInit {
   protected readonly title = signal('projet4');
+  constructor(
+    @Inject(PLATFORM_ID) private platformId: Object,
+    private router: Router ) {}
+
+  ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      initFlowbite();
+
+      this.router.events.pipe(
+        filter(event => event instanceof NavigationEnd)
+      ).subscribe(() => {
+        setTimeout(() => initFlowbite(), 0);
+      });
+    }
+  }
 }
