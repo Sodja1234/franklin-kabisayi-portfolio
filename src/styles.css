@@ -6,3 +6,14 @@
 @tailwind utilities;
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* Dans votre styles.css */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
