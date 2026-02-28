@@ -5,10 +5,11 @@ import { isPlatformBrowser } from '@angular/common';
 import { filter } from 'rxjs/operators';
 import { Navbar } from './components/navbar/navbar';
 import { Hero } from './components/hero/hero';
+import { Skills } from './components/skills/skills';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Hero],
+  imports: [RouterOutlet, Navbar, Hero, Skills],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
