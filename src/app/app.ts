@@ -7,10 +7,11 @@ import { Navbar } from './components/navbar/navbar';
 import { Hero } from './components/hero/hero';
 import { Skills } from './components/skills/skills';
 import { SkillsCarousel } from './components/skills-carousel/skills-carousel';
+import { Qualification } from './components/qualification/qualification';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel],
+  imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel, Qualification],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
