@@ -6,10 +6,11 @@ import { filter } from 'rxjs/operators';
 import { Navbar } from './components/navbar/navbar';
 import { Hero } from './components/hero/hero';
 import { Skills } from './components/skills/skills';
+import { SkillsCarousel } from './components/skills-carousel/skills-carousel';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Hero, Skills],
+  imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
