@@ -1,14 +1,11 @@
-<section class="bg-white dark:bg-gray-900 py-8">
-  <div class="max-w-screen-xl mx-auto px-4 relative group">
-
-    <div class="max-w-screen-md mb-8 lg:mb-12 ml-auto text-right">
+<section class="bg-linear-to-br from-gray-900 via-purple-900 to-black pt-20 font-poppins py-8">
+  <div class="max-w-7xl mx-auto px-4 relative group">
+    <div class="max-w-screen-3xl text-center mb-8 lg:mb-16">
       <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white">Ma Stack</h2>
-      <p class="text-gray-500 sm:text-xl dark:text-gray-400 ml-auto">
-        Un arsenal de technologies, de normes et de pratiques modernes, évolutives, reconnues et sécurisées.
-      </p>
+      <p class="text-gray-500 sm:text-xl dark:text-gray-400">Un arsenal de technologies, de normes et de pratiques modernes, évolutives, reconnues et sécurisées.</p>
     </div>
 
-    <div class="relative min-h-[600px] sm:min-h-[500px] lg:min-h-[450px]">
+    <div class="relative min-h-150 sm:min-h-125 lg:min-h-112">
       @for (slide of slides(); track $index) {
         <div
           class="absolute inset-0 transition-all duration-700 ease-in-out grid lg:grid-cols-12 gap-8 items-start lg:items-center"
@@ -19,16 +16,16 @@
 
           <div class="lg:col-span-4 text-center lg:text-left">
             <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-2 lg:mb-4">{{ slide.category }}</h3>
-            <p class="text-sm sm:text-base text-gray-500 dark:text-gray-400 leading-relaxed mb-6 lg:mb-0">{{ slide.description }}</p>
+            <p class="text-sm sm:text-base font-bold text-gray-500 dark:text-gray-400 leading-relaxed mb-6 lg:mb-0">{{ slide.description }}</p>
           </div>
 
           <div class="lg:col-span-8 grid grid-cols-3 sm:grid-cols-4 gap-y-6 gap-x-3 sm:gap-y-8 sm:gap-x-4 justify-items-center">
             @for (tech of slide.techs; track tech.name) {
               <div class="flex flex-col items-center space-y-2 sm:space-y-3 group/item">
-                <div class="w-12 h-12 sm:w-16 sm:h-16 p-2 bg-gray-50 dark:bg-gray-800 rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm transition-transform group-hover/item:scale-110">
+                <div class="w-12 h-12 sm:w-16 sm:h-16 p-2 bg-gray-50 rounded-xl border border-gray-100 dark:border-gray-700 shadow-sm transition-transform group-hover/item:scale-110">
                   <img aria-label="image du logo" [src]="tech.logo" class="w-full h-full object-contain" [alt]="tech.name">
                 </div>
-                <span class="text-white bg-blue-600 dark:bg-blue-700 font-medium rounded-lg text-[10px] sm:text-xs px-2 py-1 sm:px-3 sm:py-1.5 whitespace-nowrap">
+                <span class="text-white bg-sky-900 font-medium rounded-lg text-[10px] sm:text-xs px-2 py-1 sm:px-3 sm:py-1.5 whitespace-nowrap">
                   {{ tech.name }}
                 </span>
               </div>
