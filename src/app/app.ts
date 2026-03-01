@@ -10,10 +10,12 @@ import { SkillsCarousel } from './components/skills-carousel/skills-carousel';
 import { Qualification } from './components/qualification/qualification';
 import { Project } from './components/project/project';
 import { Certification } from './components/certification/certification';
+import { Contacts } from './components/contacts/contacts';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel, Qualification, Project, Certification],
+  imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel, Qualification, Project, Certification,
+    Contacts],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
