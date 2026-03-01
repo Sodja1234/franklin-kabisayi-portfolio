@@ -11,11 +11,12 @@ import { Qualification } from './components/qualification/qualification';
 import { Project } from './components/project/project';
 import { Certification } from './components/certification/certification';
 import { Contacts } from './components/contacts/contacts';
+import { Footer } from './components/footer/footer';
 
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, Navbar, Hero, Skills, SkillsCarousel, Qualification, Project, Certification,
-    Contacts],
+    Contacts, Footer],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
