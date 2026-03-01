@@ -1,76 +1,39 @@
-<nav class="bg-white fixed w-full z-20 top-0 start-0 border-default">
-  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
-        <svg class="w-[35px] h-[35px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+<nav class="bg-transparent fixed w-full z-20 top-0 start-0 font-poppins">
+  <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="#" class="bg-black/80 rounded-full p-3 flex items-center space-x-3 rtl:space-x-reverse">
+        <svg class="w-9 h-9 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
           <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m10.051 8.102-3.778.322-1.994 1.994a.94.94 0 0 0 .533 1.6l2.698.316m8.39 1.617-.322 3.78-1.994 1.994a.94.94 0 0 1-1.595-.533l-.4-2.652m8.166-11.174a1.366 1.366 0 0 0-1.12-1.12c-1.616-.279-4.906-.623-6.38.853-1.671 1.672-5.211 8.015-6.31 10.023a.932.932 0 0 0 .162 1.111l.828.835.833.832a.932.932 0 0 0 1.111.163c2.008-1.102 8.35-4.642 10.021-6.312 1.475-1.478 1.133-4.77.855-6.385Zm-2.961 3.722a1.88 1.88 0 1 1-3.76 0 1.88 1.88 0 0 1 3.76 0Z"/>
         </svg>
-        <span class="self-center text-lg text-heading font-semibold whitespace-nowrap">Meet Franklin</span>
+        <span class="self-center text-lg font-alkatra font-semibold whitespace-nowrap text-white">Meet Franklin</span>
     </a>
-    <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-dropdown" aria-expanded="false">
+    <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-white rounded-lg md:hidden hover:bg-black/80 focus:outline-none focus:ring-2 focus:ring-white/20" aria-controls="navbar-dropdown" aria-expanded="false">
         <span class="sr-only">Open main menu</span>
         <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
     </button>
-    <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
-      <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+    <div class="bg-black/80 rounded-full p-3 hidden w-full md:block md:w-auto" id="navbar-dropdown">
+      <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-white/10 rounded-lg bg-black md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent">
         <li>
-          <a href="#" class="block text-sm py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home</a>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Home</a>
         </li>
         <li>
-          <a href="#" class="block text-sm py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About me</a>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Mes Skills</a>
         </li>
         <li>
-            <button id="dropdownNvbarButton1" data-dropdown-toggle="dropdownNavbar1" class="flex text-sm items-center justify-between w-full py-2 px-3 rounded font-medium text-heading md:w-auto hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0">
-              Skills
-              <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"/></svg>
-          </button>
-          <!-- Dropdown menu -->
-          <div id="dropdownNavbar1" class="z-10 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44">
-              <ul class="p-2 text-sm text-body font-medium" aria-labelledby="dropdownNvbarButton1">
-                <li>
-                  <a href="#" class="inline-flex text-sm items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Hard Skills</a>
-                </li>
-                <li>
-                  <a href="#" class="inline-flex text-sm items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Soft Skills</a>
-                </li>
-              </ul>
-          </div>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Ma Stack</a>
         </li>
         <li>
-            <button id="dropdownNvbarButton2" data-dropdown-toggle="dropdownNavbar2" class="flex text-sm items-center text-sm justify-between w-full py-2 px-3 rounded font-medium text-heading md:w-auto hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0">
-              Projects and Labs
-              <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"/></svg>
-          </button>
-          <!-- Dropdown menu -->
-          <div id="dropdownNavbar2" class="z-10 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44">
-              <ul class="p-2 text-sm text-body font-medium" aria-labelledby="dropdownNvbarButton2">
-                <li>
-                  <a href="#" class="inline-flex text-sm items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Security Projects</a>
-                </li>
-                <li>
-                  <a href="#" class="inline-flex text-sm items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Development Projets</a>
-                </li>
-                <li>
-                  <a href="#" class="inline-flex text-sm items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded">Others Projects and Labs</a>
-                </li>
-              </ul>
-          </div>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Mes Qualifications</a>
         </li>
         <li>
-          <a href="#" class="block text-sm py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</a>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Projets</a>
         </li>
         <li>
-          <a href="#" class="block text-sm py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Testimonials</a>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Mes Certificats</a>
         </li>
         <li>
-          <a href="#" class="block text-sm py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contacts</a>
+          <a href="#" class="block text-sm py-2 px-3 text-white rounded hover:bg-white/10 md:hover:bg-transparent md:border-0 md:hover:text-purple-400 md:p-0">Contacts</a>
         </li>
-        <li>
-          <a aria-label="lien" href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">
-            <svg class="w-[26px] h-[26px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5V3m0 18v-2M7.05 7.05 5.636 5.636m12.728 12.728L16.95 16.95M5 12H3m18 0h-2M7.05 16.95l-1.414 1.414M18.364 5.636 16.95 7.05M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/>
-            </svg>
-          </a>
-        </li>
+
       </ul>
     </div>
   </div>
