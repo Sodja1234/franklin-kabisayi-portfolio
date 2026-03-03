@@ -7,7 +7,31 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Dans votre styles.css */
+@theme {
+  /* Polices personnalisées */
+  --font-alkatra: "Alkatra", system-ui;
+  --font-poppins: "Poppins", sans-serif;
+
+  /* Palette de couleurs basée sur vos thèmes */
+  --color-mist-deep: #0f172a; /* Slate-900 */
+  --color-mist-purple: #581c87; /* Purple-900 */
+
+  --color-azure-sky: #0c4a6e; /* Sky-900 */
+  --color-azure-slate: #020617; /* Slate-950 */
+}
+
+@layer base {
+  /* On définit Poppins comme base pour tout le projet */
+  body {
+    @apply font-poppins antialiased;
+  }
+
+  /* On force Alkatra pour tous les niveaux de titres automatiquement */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-alkatra;
+  }
+}
+
 @layer utilities {
   .no-scrollbar::-webkit-scrollbar {
     display: none;

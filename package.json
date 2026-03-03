@@ -1,5 +1,5 @@
 {
-  "name": "projet4",
+  "name": "Meet Franklin",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:projet4": "node dist/projet4/server/server.mjs"
+    "serve:ssr:Meet Franklin": "node dist/Meet Franklin/server/server.mjs"
   },
   "prettier": {
     "printWidth": 100,

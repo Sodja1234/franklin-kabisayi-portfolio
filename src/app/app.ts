@@ -21,7 +21,7 @@ import { Footer } from './components/footer/footer';
   styleUrl: './app.css'
 })
 export class App implements OnInit {
-  protected readonly title = signal('projet4');
+  protected readonly title = signal('Meet Franklin');
   constructor(
     @Inject(PLATFORM_ID) private platformId: Object,
     private router: Router ) {}
